@@ -16,16 +16,12 @@ A personal menu bar organizer for macOS — hide the clutter, keep what matters,
 
 Requires macOS 14+ and the Xcode Command Line Tools.
 
-To restore from this private GitHub repository, use an account that has access:
-
 ```sh
 gh repo clone jahidbappi/BaarTaar
 cd BaarTaar
 ```
 
-The repository includes the complete source, app icon and build scripts. Generated `.build/`
-and `build/` directories and personal macOS settings are recreated locally. The Swift package
-uses system frameworks and has no external package dependencies.
+The Swift package uses only system frameworks and has no external dependencies.
 
 ```sh
 ./build.sh            # builds build/BaarTaar.app
